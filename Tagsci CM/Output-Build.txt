@@ -1,0 +1,6 @@
+﻿Build started at 10:37 PM...
+1>------ Build started: Project: Tagsci CM, Configuration: Debug Any CPU ------
+1>  Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+1>  Tagsci CM -> C:\Users\User\source\repos\GROUP 5 - ICT\Tagsci CM\Tagsci CM\bin\Debug\net10.0-windows\Tagsci CM.dll
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 10:37 PM and took 01.093 seconds ==========

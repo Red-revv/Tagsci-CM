@@ -1,0 +1,66 @@
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+Partial Class Form5
+    Inherits System.Windows.Forms.Form
+
+    'Form overrides dispose to clean up the component list.
+    <System.Diagnostics.DebuggerNonUserCode()> _
+    Protected Overrides Sub Dispose(ByVal disposing As Boolean)
+        Try
+            If disposing AndAlso components IsNot Nothing Then
+                components.Dispose()
+            End If
+        Finally
+            MyBase.Dispose(disposing)
+        End Try
+    End Sub
+
+    'Required by the Windows Form Designer
+    Private components As System.ComponentModel.IContainer
+
+    'NOTE: The following procedure is required by the Windows Form Designer
+    'It can be modified using the Windows Form Designer.  
+    'Do not modify it using the code editor.
+    <System.Diagnostics.DebuggerStepThrough()> _
+    Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Form5))
+        btnReportIssue = New Button()
+        btnMyReports = New Button()
+        SuspendLayout()
+        ' 
+        ' btnReportIssue
+        ' 
+        btnReportIssue.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
+        btnReportIssue.Location = New Point(122, 117)
+        btnReportIssue.Name = "btnReportIssue"
+        btnReportIssue.Size = New Size(253, 215)
+        btnReportIssue.TabIndex = 0
+        btnReportIssue.Text = "Report an Issue"
+        btnReportIssue.UseVisualStyleBackColor = False
+        ' 
+        ' btnMyReports
+        ' 
+        btnMyReports.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
+        btnMyReports.Location = New Point(415, 117)
+        btnMyReports.Name = "btnMyReports"
+        btnMyReports.Size = New Size(253, 215)
+        btnMyReports.TabIndex = 1
+        btnMyReports.Text = "View Your Report History"
+        btnMyReports.UseVisualStyleBackColor = False
+        ' 
+        ' Form5
+        ' 
+        AutoScaleDimensions = New SizeF(7F, 15F)
+        AutoScaleMode = AutoScaleMode.Font
+        BackgroundImage = CType(resources.GetObject("$this.BackgroundImage"), Image)
+        BackgroundImageLayout = ImageLayout.Stretch
+        ClientSize = New Size(800, 450)
+        Controls.Add(btnMyReports)
+        Controls.Add(btnReportIssue)
+        Name = "Form5"
+        Text = "Form5"
+        ResumeLayout(False)
+    End Sub
+
+    Friend WithEvents btnReportIssue As Button
+    Friend WithEvents btnMyReports As Button
+End Class
